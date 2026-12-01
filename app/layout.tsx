@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "HotCol Room",
+  title: "HostPilot Room",
   description:
     "In-room guest portal for food, drink, laundry, and stay billing.",
 };

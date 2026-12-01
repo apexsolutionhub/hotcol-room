@@ -11,7 +11,7 @@ type PageHeroProps = {
 
 /** Reception-style section intro used across guest pages. */
 export function PageHero({
-  eyebrow = "HotCol Room",
+  eyebrow = "HostPilot Room",
   title,
   description,
   icon,

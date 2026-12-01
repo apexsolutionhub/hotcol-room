@@ -99,7 +99,7 @@ function LoginForm() {
             <span className="text-sm font-bold tracking-tight">HC</span>
           </div>
           <p className="text-[10px] font-medium uppercase tracking-[0.22em] text-primary md:text-xs">
-            HotCol Room
+            HostPilot Room
           </p>
           <h1 className="mt-2 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
             Enter your room code
