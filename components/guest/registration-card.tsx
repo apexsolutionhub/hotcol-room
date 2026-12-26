@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { APEX_SOLUTION, HOTCOL_SYSTEM } from "@/constants/branding";
+import { APEX_SOLUTION, ATRIO_SYSTEM } from "@/constants/branding";
 import type { GuestStay } from "@/lib/api/guest";
 import { cn } from "@/lib/utils";
 
@@ -103,14 +103,14 @@ export function GuestRegistrationCard({ stay }: { stay: GuestStay }) {
           <div className="flex shrink-0 flex-col items-end gap-2">
             <div className="flex items-center gap-2 rounded-lg border border-zinc-200 bg-zinc-50 px-2.5 py-1.5">
               <Image
-                src={HOTCOL_SYSTEM.logoPath}
-                alt={HOTCOL_SYSTEM.name}
+                src={ATRIO_SYSTEM.logoPath}
+                alt={ATRIO_SYSTEM.name}
                 width={28}
                 height={28}
-                className="rounded-md object-cover"
+                className="rounded-md object-contain"
               />
               <span className="text-[10px] font-semibold uppercase tracking-wider text-zinc-600">
-                {HOTCOL_SYSTEM.name}
+                {ATRIO_SYSTEM.name}
               </span>
             </div>
             <p className="text-right text-xs font-semibold text-zinc-800">
@@ -229,7 +229,7 @@ export function GuestRegistrationCard({ stay }: { stay: GuestStay }) {
             <p>
               Powered by{" "}
               <span className="font-medium text-emerald-900">
-                {HOTCOL_SYSTEM.name}
+                {ATRIO_SYSTEM.name}
               </span>{" "}
               lodging
             </p>

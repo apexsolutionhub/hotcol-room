@@ -1,5 +1,5 @@
-const TOKEN_KEY = "hotcol_room_guest_token";
-const STAY_KEY = "hotcol_room_guest_stay";
+const TOKEN_KEY = "atrio_room_guest_token";
+const STAY_KEY = "atrio_room_guest_stay";
 
 export type StoredGuestStay = {
   id: number;

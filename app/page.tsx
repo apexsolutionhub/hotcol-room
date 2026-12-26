@@ -96,10 +96,10 @@ function LoginForm() {
       <div className="relative z-10 mx-auto flex w-full max-w-md flex-1 flex-col justify-center px-4 py-10">
         <div className="guest-animate-in mb-8 text-center">
           <div className="mx-auto mb-4 flex size-12 items-center justify-center rounded-xl bg-sidebar-primary text-sidebar-primary-foreground shadow-sm ring-1 ring-sidebar-primary/30">
-            <span className="text-sm font-bold tracking-tight">HC</span>
+            <img src="/assets/atrio-icon.png" alt="Atrio" className="size-12 rounded-xl object-cover" />
           </div>
           <p className="text-[10px] font-medium uppercase tracking-[0.22em] text-primary md:text-xs">
-            HostPilot Room
+            Atrio Room
           </p>
           <h1 className="mt-2 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
             Enter your room code

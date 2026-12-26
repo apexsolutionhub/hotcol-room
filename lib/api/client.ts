@@ -43,7 +43,7 @@ export async function graphqlRequest<T>(
     const msg = res.data.errors.map((e) => e.message).filter(Boolean).join(" · ");
     if (/pool timeout|failed to retrieve a connection/i.test(msg)) {
       throw new Error(
-        "Room API could not open a database connection. Redeploy hotcol-backend and try again.",
+        "Room API could not open a database connection. Redeploy Atrio API and try again.",
       );
     }
     throw new Error(msg || "Request failed");
@@ -58,7 +58,7 @@ export function notifyError(error: unknown, fallback = "Something went wrong") {
       return "Request timed out. Check your connection and try again.";
     }
     if (!error.response && error.message === "Network Error") {
-      return `Could not reach the room API at ${API_URL}. Confirm hotcol-backend is deployed on Vercel.`;
+      return `Could not reach the room API at ${API_URL}. Confirm Atrio API is deployed on Vercel.`;
     }
   }
   if (error instanceof Error && error.message) return error.message;

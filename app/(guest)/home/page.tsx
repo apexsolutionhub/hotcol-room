@@ -144,7 +144,7 @@ export default function HomePage() {
             : " Your stay is connected.") +
           " Use the phone icon next to Logout to call the hotel."
         }
-        icon={<span className="text-sm font-bold">HC</span>}
+        icon={<img src="/assets/atrio-icon.png" alt="" className="size-8 rounded-lg object-cover" />}
       />
 
       <section className="space-y-3">

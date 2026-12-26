@@ -203,11 +203,11 @@ export function GuestShell({
         <aside className="hidden w-56 shrink-0 flex-col border-r border-border/80 bg-sidebar/40 print:hidden lg:flex">
           <div className="flex items-center gap-2.5 border-b border-border/70 px-4 py-4">
             <div className="flex size-9 shrink-0 items-center justify-center rounded-xl bg-sidebar-primary text-sidebar-primary-foreground shadow-sm ring-1 ring-sidebar-primary/20">
-              <span className="text-xs font-bold tracking-tight">HC</span>
+              <img src="/assets/atrio-icon.png" alt="" className="size-9 rounded-xl object-cover" />
             </div>
             <div className="min-w-0">
               <p className="truncate text-sm font-semibold tracking-tight">
-                HostPilot Room
+                Atrio Room
               </p>
               <p className="truncate text-[11px] text-muted-foreground">
                 Guest portal
